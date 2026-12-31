@@ -9,5 +9,5 @@
 ## Result
 
 - Language: python3 ([solution](solution.py))
-- Runtime: 0 ms
-- Memory: 19.2 MB
+- Runtime: 1 ms
+- Memory: 19.6 MB
