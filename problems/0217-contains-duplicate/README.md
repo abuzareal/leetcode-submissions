@@ -4,10 +4,10 @@
 
 | Difficulty | Topics | Solved |
 | --- | --- | --- |
-| Easy | Array, Hash Table, Sorting | 2027-01-01 |
+| Easy | Array, Hash Table, Sorting | 2027-01-02 |
 
 ## Result
 
 - Language: python3 ([solution](solution.py))
-- Runtime: 13 ms
-- Memory: 33.2 MB
+- Runtime: 10 ms
+- Memory: 33.4 MB
